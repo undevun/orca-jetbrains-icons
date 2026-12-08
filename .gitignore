@@ -1,0 +1,9 @@
+node_modules/
+.orca/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.swp
+*~
+.idea/

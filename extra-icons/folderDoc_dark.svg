@@ -1,0 +1,7 @@
+<!-- Copyright © 2000–2026 JetBrains s.r.o. -->
+<svg width="16" height="16" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+  <path fill="#43454a" d="M7 8.5A2.5 2.5 0 0 1 9.5 6h5c0-.83-.67-1.5-1.5-1.5H8.25L6.48 2.65a.48.48 0 0 0-.36-.15H3c-.83 0-1.5.67-1.5 1.5v8c0 .83.67 1.5 1.5 1.5h4z"/>
+  <path fill="none" stroke="#ced0d6" stroke-linecap="round" d="M6.5 13.5H3c-.83 0-1.5-.67-1.5-1.5V4c0-.83.67-1.5 1.5-1.5h3.12c.14 0 .27.06.36.15L8.25 4.5H13c.65 0 1.21.42 1.41 1"/>
+  <path fill="#45322b" stroke="#c77d55" stroke-miterlimit="10" d="M14.5 7.5h-5a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1v-6a1 1 0 0 0-1-1Z"/>
+  <path fill="none" stroke="#c77d55" stroke-linecap="round" stroke-miterlimit="10" d="M10.5 10.5h3m-3 2h3"/>
+</svg>

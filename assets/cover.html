@@ -1,0 +1,96 @@
+<!doctype html>
+<!-- Source of cover.png. Render with scripts/render_cover.sh -->
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1600px; height: 1000px; overflow: hidden; }
+  body {
+    position: relative;
+    font-family: -apple-system, "SF Pro Display", "Helvetica Neue", sans-serif;
+    background: #f4f5f8;
+  }
+  /* Dark half, split by a slanted line like a before/after slider. */
+  .dark-side {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(900px 600px at 15% 10%, #2a2d36 0%, transparent 70%),
+      #16171a;
+    clip-path: polygon(0 0, 1180px 0, 980px 1000px, 0 1000px);
+  }
+  .light-side {
+    position: absolute; inset: 0;
+    background: radial-gradient(800px 600px at 95% 95%, #e6e9f2 0%, transparent 70%);
+  }
+  .split {
+    position: absolute; left: 1080px; top: -40px; width: 2px; height: 1080px;
+    background: linear-gradient(#548af7, #b46cf0, #f08a5d);
+    transform: rotate(11.3deg); transform-origin: 50% 50%;
+  }
+  .knob {
+    position: absolute; left: 1036px; top: 700px; width: 56px; height: 56px; margin-left: -27px;
+    border-radius: 50%; background: #fff;
+    box-shadow: 0 0 0 2px #b46cf0, 0 10px 30px rgba(0,0,0,.35);
+    display: grid; place-items: center;
+    font: 600 20px -apple-system, sans-serif; color: #6b5cf0; letter-spacing: 2px;
+  }
+  .grid {
+    position: absolute; left: 760px; top: 110px;
+    display: grid; grid-template-columns: repeat(7, 100px); grid-auto-rows: 100px;
+  }
+  .grid img { width: 52px; height: 52px; margin: 24px; }
+  .tag {
+    position: absolute; font: 600 13px "SF Mono", Menlo, monospace; letter-spacing: .25em;
+  }
+  .tag.d { left: 760px; top: 66px; color: #6f7380; }
+  .tag.l { left: 1384px; top: 66px; color: #9a9ca5; }
+
+  .title { position: absolute; left: 96px; top: 210px; color: #fff; }
+  .kicker { font: 600 14px "SF Mono", Menlo, monospace; letter-spacing: .28em; color: #8b8e99; }
+  h1 { font-size: 104px; line-height: .95; letter-spacing: -.045em; font-weight: 800; margin-top: 26px; }
+  h1 .u {
+    background: linear-gradient(90deg, #548af7 0%, #b46cf0 50%, #f08a5d 100%);
+    -webkit-background-clip: text; color: transparent;
+  }
+  .lead { position: absolute; left: 96px; top: 640px; width: 560px;
+          font-size: 25px; line-height: 1.45; color: #b9bcc6; }
+  .fine { position: absolute; left: 96px; bottom: 80px; width: 540px;
+          font-size: 14px; line-height: 1.6; color: #6f7380; }
+
+  .stats { position: absolute; right: 100px; bottom: 76px; display: flex; gap: 56px; color: #16171a; }
+  .stat b { display: block; font-size: 76px; font-weight: 800; letter-spacing: -.04em; line-height: 1; }
+  .stat span { font-size: 17px; color: #6f7380; }
+</style>
+</head>
+<body>
+  <div class="light-side"></div>
+  <div class="dark-side"></div>
+  <div class="split"></div>
+
+  <div class="tag d">DARK</div>
+  <div class="tag l">LIGHT</div>
+  <div class="grid" id="grid"></div>
+  <div class="knob">‹›</div>
+
+  <div class="title">
+    <div class="kicker">ORCA ICON THEME</div>
+    <h1>JetBrains<br>Icons<br><span class="u">Universal</span></h1>
+  </div>
+  <p class="lead">One set of JetBrains New UI icons that reads on dark and light themes alike. No switching packs.</p>
+  <p class="fine">Unofficial pack, not made or supported by JetBrains. Icons from intellij-community and JetBrains IDE plugins under Apache 2.0, colors adjusted for both themes.</p>
+
+  <div class="stats">
+    <div class="stat"><b>124</b><span>icons</span></div>
+    <div class="stat"><b>312</b><span>files and folders</span></div>
+  </div>
+<script>
+  const icons = `go rust python typeScript javaScript kotlin java
+    swift ruby php csharp cpp scala goMod
+    html css sass vue json yaml markdown
+    docker dockerCompose terraform graphql sql npm cargo
+    folderGit folderTest eslint prettier jupyter shell fsharp`.split(/\s+/).filter(Boolean);
+  document.getElementById("grid").innerHTML = icons.map(n => `<img src="../icons/${n}.svg">`).join("");
+</script>
+</body>
+</html>
