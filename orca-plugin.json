@@ -1,9 +1,15 @@
 {
   "manifestVersion": 2,
   "id": "jetbrains-icons",
-  "name": "JetBrains Icons",
+  "name": "JetBrains Icons Universal",
   "version": "0.1.0",
   "description": "An unofficial pack of JetBrains New UI file and folder icons, not made or supported by JetBrains. One set of icons reads well in both light and dark themes and covers more than 300 files and folders, from Go, Rust and Python to TypeScript tooling and .NET projects.",
+  "author": {
+    "name": "undevun",
+    "url": "https://github.com/undevun"
+  },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/undevun/orca-jetbrains-icons",
   "engines": {
     "orca": ">=1.4.246"
   },

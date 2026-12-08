@@ -1,4 +1,4 @@
-# JetBrains Icons
+# JetBrains Icons Universal
 
 An unofficial icon theme for Orca built from the file and folder icons of the JetBrains New UI. JetBrains does not make or support this pack.
 
@@ -20,11 +20,13 @@ orca plugin dev reload .
 
 ## Install
 
+In Orca open Settings → Plugins, find JetBrains Icons Universal and install it. Then open Settings → Appearance → Icon theme and pick JetBrains Icons Universal.
+
+To try a local checkout instead:
+
 ```sh
 orca plugin dev load .
 ```
-
-Then in Orca open Settings → Appearance → Icon theme and pick JetBrains Icons Universal.
 
 ## License
 
